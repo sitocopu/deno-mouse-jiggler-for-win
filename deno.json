@@ -1,0 +1,6 @@
+{
+    "tasks": {
+        "start": "deno run --allow-ffi main.ts",
+        "compile": "deno compile --allow-ffi --output mouse-jiggler.exe main.ts"
+    }	
+}
